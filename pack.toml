@@ -1,0 +1,25 @@
+# yaml: a built-in language pack (docs/develop/packs.md)
+schema = 1
+summary = "YAML language support"
+
+[files]
+extensions = ["yml", "yaml"]
+names = [".clang-format", ".clang-tidy", ".clangd", ".prettierrc", ".eslintrc", "CITATION.cff", "pixi.lock"]
+mode_regexp = "\\.ya?ml\\'"
+
+[[grammars]]
+name = "yaml"
+repo = "https://github.com/tree-sitter-grammars/tree-sitter-yaml"
+commit = "94334abed8e6fdce340151d0bddd6226c36c03e8"
+tree_sha256 = "d695999479b25084b4750c3e59854dc960d488f75495d8ed4239c0591b54a62b"
+src = "src"
+required = true
+
+[mode]
+ts = "yaml-ts-mode"
+builtin = true
+classic = "yaml-mode"
+
+# the signs of a comment (the command that comments lines)
+[comments]
+line = "#"
